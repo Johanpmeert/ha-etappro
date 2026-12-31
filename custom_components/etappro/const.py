@@ -31,6 +31,7 @@ SENSORS = [
     ("power_total", "Active Power Total", 344, "float32", 2, 1.0, "W", "power", "measurement", 0),
     ("energy_counter", "Energy Counter", 374, "float32", 2, 1.0, "Wh", "energy", "total_increasing", 0),
 ]
+
 MODE_STATUS_MAP = {
     "A1": "Unplugged",
     "A2": "Unplugged (Ready)",
@@ -43,10 +44,3 @@ MODE_STATUS_MAP = {
     "E": "No Power / Offline",
     "F": "Charger Fault",
 }
-```[cite: 3]
-
-### 2. Add the status sensor to `custom_components/etappro/sensor.py`
-Update your `sensor.py` to import `MODE_STATUS_MAP`, append `ETAPProStatusSensor` to the `entities` list, and define the class at the bottom:
-
-```python
-from .const import DOMAIN, MODE_STATUS_MAP, SENSORS
