@@ -17,9 +17,11 @@ def _decode_registers(registers: list[int], data_type: str, scale: float):
     if data_type == "float32":
         return struct.unpack(">f", raw)[0] * scale
     if data_type == "int16":
-        return struct.unpack(">h", raw)[0] * scale
+        val = struct.unpack(">h", raw)[0]
+        return val if scale == 1.0 else val * scale
     if data_type == "uint16":
-        return struct.unpack(">H", raw)[0] * scale
+        val = struct.unpack(">H", raw)[0]
+        return val if scale == 1.0 else val * scale
     if data_type == "string":
         return raw.decode("ascii", errors="ignore").strip("\x00 ")
     return None
