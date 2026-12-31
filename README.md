@@ -6,21 +6,20 @@ A local-polling Home Assistant custom integration for **ETAPPro EV chargers** vi
 
 * **Home Assistant** `2026.12` or newer
 * **ETAPPro EV charger** reachable on your local network with Modbus TCP enabled (default port `502`, slave ID `1`)
-* *(Recommended)* **HACS** (Home Assistant Community Store) for easy installation and updates
+* A **GitHub account** (if installing via the built-in Marketplace)
 
 ---
 
 ## Installation
 
-### Option 1: Install via HACS (Recommended)
+### Option 1: Install via Home Assistant Marketplace (Recommended)
 
-1. Open Home Assistant and go to **HACS** in the sidebar.
-2. Click the three-dot menu (**⋮**) in the top-right corner and select **Custom repositories**.
-3. Paste the repository URL into the **Repository** field: https://github.com/Johanpmeert/ha-etappro
-4. Set **Type** to **Integration** and click **Add**.
-5. Close the dialog, search for **ETAPPro EV Charger** in HACS, and open it.
-6. Click **Download** in the bottom-right corner and confirm.
-7. **Restart Home Assistant** (**Settings** → **System** → **Restart** → **Restart Home Assistant**).
+1. Open Home Assistant and go to **Settings** → **Marketplace**.
+2. Click **Add from link**.
+3. Paste the repository URL: https://github.com/Johanpmeert/ha-etappro
+4. If prompted, sign in with your GitHub account via the device authorization screen.
+5. Download/install **ETAPPro EV Charger**.
+6. **Restart Home Assistant** (**Settings** → **System** → **Restart** → **Restart Home Assistant**).
 
 ### Option 2: Manual Installation
 
