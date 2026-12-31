@@ -21,7 +21,8 @@ A local-polling Home Assistant custom integration for **ETAPPro EV chargers** vi
 5. Download/install **ETAPPro EV Charger**.
 6. Stay in **Settings** → **Marketplace**, search for **ETAPPro EV Charger**, and open it.
 7. Click the blue **Install** button on the right-hand side and confirm. (Wait until it shows the installed version before continuing.)
-8. **Restart Home Assistant** (**Settings** → **System** → **Restart** → **Restart Home Assistant**).
+8. Fill in the ETAPPro ip address, rest should be ok.
+9. **Restart Home Assistant** (**Settings** → **System** → **Restart** → **Restart Home Assistant**).
 
 ### Option 2: Manual Installation
 
