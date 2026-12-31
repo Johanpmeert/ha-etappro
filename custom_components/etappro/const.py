@@ -33,6 +33,7 @@ SENSORS = [
 ]
 
 MODE_STATUS_MAP = {
+    "A": "Unplugged",
     "A1": "Unplugged",
     "A2": "Unplugged (Ready)",
     "B1": "Connected (Waiting)",
