@@ -57,7 +57,7 @@ class ETAPProCoordinator(DataUpdateCoordinator):
                 result = await self.client.read_holding_registers(
                     address=address,
                     count=count,
-                    slave=self.slave,
+                    device_id=self.slave,
                 )
                 if result.isError():
                     _LOGGER.warning("Error reading register %s (%s)", address, key)
